@@ -28,7 +28,7 @@ The other books were added as reads like *This Cursed Beautiful Land*, books by 
 
 ## Editing
 
-The page is one self-contained file, `index.html`, generated from:
+The page is one file, `index.html` (its icons are in `icons/`), generated from:
 
 | File | What it holds |
 | --- | --- |
